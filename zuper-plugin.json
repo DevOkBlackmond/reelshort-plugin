@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "api": 2,
+  "id": "reelshort-pluginapp",
+  "name": "ReelShort",
+  "version": "1.0.0",
+  "entry": "plugin.js",
+  "icon": "assets/icon.png",
+  "description": "Miniseries de ReelShort y episodios gratuitos en Shorts de ZUPER.",
+  "categories": ["series"],
+  "capabilities": ["shorts", "episodes", "resolve"],
+  "hosts": ["www.reelshort.com", "v-img.crazymaplestudios.com", "v-mps.crazymaplestudios.com"]
+}
